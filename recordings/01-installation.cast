@@ -1067,3 +1067,8 @@
 [3450.699891, "o", "\u001b[A\u001b[A\u001b[A\u001b[A\r\u001b[0;32m@vasundhrav3101-eng \u001b[0m➜ \u001b[1;34m/workspaces/Week-8-Day-1-AI-Customer-Support-Agent \u001b[0;36m(\u001b[1;31mmain\u001b[0;36m) \u001b[0m$ git status --short"]
 [3450.700264, "o", "\r\n\r\n\rgit add recordings/01-installation.cast\r\n\r\n\rgit commit -m \"Save final installation recording update\"\r\n\u001b[?2004l\r"]
 [3450.70413, "o", " \u001b[31mM\u001b[m recordings/01-installation.cast\r\n \u001b[31mM\u001b[m recordings/02-smoke-tests.cast\r\n \u001b[31mM\u001b[m recordings/03-unit-tests.cast\r\n \u001b[31mM\u001b[m recordings/04-customer-support-demo.cast\r\n \u001b[31mM\u001b[m recordings/05-webhook-demo.cast\r\n"]
+[3450.783698, "o", "[main e58f083] Save final installation recording update\r\n"]
+[3450.784832, "o", " 1 file changed, 12 insertions(+)\r\n"]
+[3450.799674, "o", "\u001b[?2004h\u001b[0;32m@vasundhrav3101-eng \u001b[0m➜ \u001b[1;34m/workspaces/Week-8-Day-1-AI-Customer-Support-Agent \u001b[0;36m(\u001b[1;31mmain\u001b[0;36m) \u001b[0m$ "]
+[3464.942557, "o", "\u001b[7mgit add recordings/\u001b[27m\r\n\r\n\r\u001b[7mgit commit -m \"Save remaining customer support demo recordings\"\u001b[27m\r\n\r\n\r\u001b[7mgit status\u001b[27m"]
+[3466.197153, "o", "\u001b[A\u001b[A\u001b[A\u001b[A\r\u001b[0;32m@vasundhrav3101-eng \u001b[0m➜ \u001b[1;34m/workspaces/Week-8-Day-1-AI-Customer-Support-Agent \u001b[0;36m(\u001b[1;31mmain\u001b[0;36m) \u001b[0m$ git add recordings/\r\n\r\n\rgit commit -m \"Save remaining customer support demo recordings\"\r\n\r\n\rgit status\r\n\u001b[?2004l\r"]
